@@ -1,0 +1,12 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# API Keys and Secrets
+.env
+token.json
+credentials.json
+
+# OS generated files
+.DS_Store
